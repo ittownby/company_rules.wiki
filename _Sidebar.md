@@ -1,6 +1,6 @@
 Bitrix Developers
-   test
-   test1
+* test
+* test1
 
 Frontend Developers
 
