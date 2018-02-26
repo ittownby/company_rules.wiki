@@ -1,1 +1,13 @@
-Welcome to the company_rules wiki!
+Правила принятия, ведения, создания проектов в комании [ITTOWN.BY](https://ittown.by/).
+
+Обязательное ознакомление каждого сотрудника с данными правилами.
+
+Тут прописаны основные сводки, методики и подходы.
+
+[Bitrix Developers](/)
+* [test](/)
+* [test1](/)
+
+[Frontend Developers](/)
+
+[SEO Specialist](/)
