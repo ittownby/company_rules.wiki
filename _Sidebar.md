@@ -1,7 +1,7 @@
-Bitrix Developers
-* test
-* test1
+[Bitrix Developers](/)
+* [test](/)
+* [test1](/)
 
-Frontend Developers
+[Frontend Developers](/)
 
-SEO Specialist
+[SEO Specialist](/)
