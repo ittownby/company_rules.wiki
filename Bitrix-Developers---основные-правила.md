@@ -28,3 +28,15 @@
 * [PSR-2](https://www.php-fig.org/psr/psr-2/)
 * [Управляющие конструкции](http://php.net/manual/ru/language.control-structures.php)
 * [Таблица сравнения типов в PHP](http://php.net/manual/ru/types.comparisons.php) (Знать от А-Я)
+* [OOP](https://www.w3resource.com/php/classes-objects/php-object-oriented-programming.php)
+* [Design Patterns](https://sourcemaking.com/design_patterns) (Factory, Builder, Singleton, Decorator, Proxy, Adapter, Iterator, Observer, Strategy, Chain of responsibility, Registry) + [IoC](https://www.codeproject.com/Articles/29271/Design-pattern-Inversion-of-control-and-Dependency) + [IoC Laravel](https://code.tutsplus.com/ru/tutorials/digging-in-to-laravels-ioc-container--cms-22167)
+
+### JavaScript
+* jQuery
+* [The Basics of DOM Manipulation in Vanilla JavaScript](https://www.sitepoint.com/dom-manipulation-vanilla-javascript-no-jquery/)
+* [Области видимости](https://habrahabr.ru/company/ruvds/blog/337038/)
+* [Области видимости + замыкания](https://habrahabr.ru/post/338462/)
+* [Замыкания](https://developer.mozilla.org/ru/docs/Web/JavaScript/Closures) + [Замыкания](https://htmlacademy.ru/blog/195-lets-learn-javascript-closures)
+* [ООП в javascript](https://developer.mozilla.org/ru/docs/Learn/JavaScript/%D0%9E%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D1%8B/Object-oriented_JS)
+* [Структуризация кода и расширяемость](https://medium.com/javascript-scene/javascript-factory-functions-vs-constructor-functions-vs-classes-2f22ceddf33e)
+* [Модульность](http://zhurov.me/blog/modular-javascript.html)
