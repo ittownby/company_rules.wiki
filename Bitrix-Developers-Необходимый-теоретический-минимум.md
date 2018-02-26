@@ -40,3 +40,7 @@
 * [ООП в javascript](https://developer.mozilla.org/ru/docs/Learn/JavaScript/%D0%9E%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D1%8B/Object-oriented_JS)
 * [Структуризация кода и расширяемость](https://medium.com/javascript-scene/javascript-factory-functions-vs-constructor-functions-vs-classes-2f22ceddf33e)
 * [Модульность](http://zhurov.me/blog/modular-javascript.html)
+
+### Регулярные выражения
+* [Простая шпаргалка](http://www.exlab.net/tools/sheets/regexp.html)
+* [Пример использования](https://infostart.ru/public/95111/)
