@@ -4,9 +4,10 @@
 2. Подключить git, сделать первый коммит
 3. Привести проект согласно [правилам компании](https://github.com/ittownby/company_rules/wiki/Bitrix-developers-%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5-%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B8-%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5-%D1%81-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0%D0%BC%D0%B8-%D0%B2-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8)
 4. Разместить включаемые области и файлы на сайте
-5. Добавить в футер включаемую область с ссылкой на нас(файл для примера можно взять с //192.168.1.2/developers/include_areas/tech_support.php)
+5. Добавить в футер включаемую область с ссылкой на нас(файл для примера можно взять с //192.168.1.2/developers/include_areas/tech_support.php) (/include_areas/support/tech_support.php)
 6. Разместить файл в //192.168.1.2/developers/this_site_support.php /bitrix/php_interfaces/
 7. Завести администратора системы (можно использовать скрипт //192.168.1.2/developers/microscripts/loginadmin.php)
 8. Отключить ненужные модули и обработчики(аналитика, статистика, проактивная защита, логирование итд)
 9. Сделать коммит в систему "[DEV] - The project is ready to support", и получить их на проде, **убедиться что все работает**!
 10. Провести начальный технический аудит, что необходимо исправить с стороны разработки
+11. Перенести счетчики и метрики в включаемую область /include_areas/support/metrics.php
