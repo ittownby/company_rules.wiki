@@ -1,6 +1,8 @@
 # Сводка по сетевому хранилищу
 Сетевое хранилище находиться по адресу //192.168.1.2 
+
 Доступ открытый
+
 [Справка](https://support.microsoft.com/ru-ru/help/323386/how-to-connect-to-shared-folders-over-the-network-on-a-domain-in-windo)
 
 ### Каталоги
