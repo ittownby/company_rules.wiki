@@ -21,6 +21,8 @@
 
 ### Linux
 * [Команды LINUX для управления файлами и работы с текстом](https://losst.ru/42-komandy-linux-kotorye-vy-dolzhny-znat)
+* [Программа Midnight Commander](http://litresp.ru/chitat/ru/%D0%9A/kostromin-viktor-alekseevich/linux-dlya-poljzovatelya/7)
+* [Файловая система](http://cs.petrsu.ru/~vadim/shell-html/s_u_2_ru.htm)
 
 ### PHP
 * [PSR-1](https://www.php-fig.org/psr/psr-1/)
