@@ -56,6 +56,10 @@ RewriteCond %{REQUEST_URI}          ^/company/news/(.*)\.php$
 ```
 Redirect 301 /catalog/dlya_karkasnogo_stroitelstva/289/ https://hostname.by/catalog/dlya_karkasnogo_stroitelstva/ocb_3_kronospan_2500_1250_9mm/
 ```
+альтернатива
+```
+RewriteRule ^old-url\.html$ /new-url.html [R=301,L]
+```
 
 Установка обработчика страницы ответа при статусе 404
 ```
