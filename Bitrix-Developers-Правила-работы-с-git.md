@@ -20,6 +20,7 @@
 * git commit -m"[#server_type#] - #description#. T:#id#"
 * git add .
 * git commit -am"[#server_type#] - #description#. T:#id#"
+* git commit --amend -m "[#server_type#] - New commit title"
 * git checkout -b #branch_name#
 * git checkout master
 * git branch
