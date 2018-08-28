@@ -37,4 +37,4 @@
 Обновить теги из удаленного репозитория: git fetch origin
 Список всех тегов: git tag -l
 Переход на тег: git checkout tags/<tag_name>
-Описание тега: git show v1.4
+Описание тега: git tag -l -n25 v1.0.*
